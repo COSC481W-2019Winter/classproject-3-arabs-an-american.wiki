@@ -16,12 +16,12 @@ Process Design
 
 ### * 1st week
  1) Back end CRUD
-   Create request - Josh Thonnissen
-   Read Request - Gavin
-   Update Requests - Sean
-   Delete Request - Anas
+  * Create request - Josh
+  * Read Request - Gavin
+  * Update Requests - Sean
+  * Delete Request - Anas
  2) Set Up the front end environment 
-  Mohammad
+  * Mohammad
 
 ### * 2nd week 
  1) Api Calls
