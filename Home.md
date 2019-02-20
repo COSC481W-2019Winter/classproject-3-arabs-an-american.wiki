@@ -17,9 +17,10 @@ Process Design
 ### * 1st week
  1) Back end CRUD
   * Create request - Josh
-  * Read Request - Gavin
-  * Update Requests - Sean
-  * Delete Request - Mohammad
+  * Read Request user/driver - Mohammad
+  * Update Requests user/driver - Sean
+  * Delete Request - Anas
+  * Details - Gavin
  2) Set Up the front end environment 
   * Anas
 
