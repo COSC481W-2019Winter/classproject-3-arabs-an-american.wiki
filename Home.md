@@ -19,9 +19,9 @@ Process Design
   * Create request - Josh
   * Read Request - Gavin
   * Update Requests - Sean
-  * Delete Request - Anas
+  * Delete Request - Mohammad
  2) Set Up the front end environment 
-  * Mohammad
+  * Anas
 
 ### * 2nd week 
  1) Api Calls
