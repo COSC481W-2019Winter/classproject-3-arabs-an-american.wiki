@@ -17,8 +17,8 @@ Process Design
 ### * 1st week
  1) Back end CRUD
   * Create request - Josh
-  * Read Request user/driver - Mohammad
-  * Update Requests user/driver - Sean
+  * Read Request user - Mohammad
+  * Update Requests user - Sean
   * Delete Request - Anas
   * Details - Gavin
  2) Set Up the front end environment 
@@ -27,3 +27,5 @@ Process Design
 ### * 2nd week 
  1) Api Calls
  2) front end/Views
+ 3) Driver CRUD
+  * Update Requests Driver - Sean
