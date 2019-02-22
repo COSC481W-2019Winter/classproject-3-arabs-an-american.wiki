@@ -1,20 +1,20 @@
 Process Design 
 
-### *  Communication tool - 
+### Communication tool - 
  1) SLACK
  2) Skype
  3) Git comments and approval
 
-### * 2 Weeks 
+### 2 Weeks 
  1) CRUD Operations 
  2) front end/Views 
  3) Api Calls
 
-### * Corresponding Components 
+### Corresponding Components 
  1) Database
  2) Front end environment 
 
-### * 1st week
+### 1st week
  1) Back end CRUD
   * Create request - Josh
   * Read Request user - Mohammad
@@ -24,7 +24,7 @@ Process Design
  2) Set Up the front end environment 
   * Anas
 
-### * 2nd week I-6
+### 2nd week I-6
  Anas-
  * Write unit tests for user crud operations
  * -Write tests to test successful conditions of each control method.
@@ -35,7 +35,8 @@ Process Design
  * Tests: returns valid info from DB for User, returns valid info from DB for driver, null	
 	
  Gavin-
- *
+ * Create method for user to view a list of all requests they have created
+ * -user shall be able to view all completed and open requests. completed request shall not be editable.
 	
  Josh-
  * Integration of user crud function
