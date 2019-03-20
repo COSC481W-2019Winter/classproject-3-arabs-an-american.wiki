@@ -10,6 +10,6 @@
 |  | Create Driver Policy Interfaces and rules |  |  |
 |  | Create User Policy Interfaces and rules |  |  |
 | Address Book |  |  |  |
-| | | Implement address book for Request Creation | |
-| | | Fix update to not update current address to selected address | |
+| | | | Implement address book for Request Creation |
+| | | | Fix update to not update current address to selected address |
 | | | | Fix dropdown to display and update all fields |
