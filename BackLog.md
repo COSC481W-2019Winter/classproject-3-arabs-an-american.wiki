@@ -1,5 +1,5 @@
-|Backlog Item |
-|---|
-| Policy Authorization |
-| Address Book |
-|  |
+|Backlog Item |Completed|
+|---|:---:|
+| Policy Authorization | |
+| Address Book |X |
+|  | |
