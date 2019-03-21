@@ -1,8 +1,11 @@
-	Date Updated: 	3/21/19				
-|	Backlog Items	|	Completed Tasks	|	Description	|
-|	---	|	:---:	|	---	|
-|	Policy Authorization	|		|	Users should be directed to login if trying to access application directly. If a user tries to access the driver functionality without appling for driver status they should be blocked for security reasons.	|
-|	Address Book	|	X	|	The user should be able to select from a list of previously used addresses to auto populate the fields of a new or existing request. This is to ease the users expierence in filling out the required forms.	|
-|	Design	|		|	The theme color and background shall be XXCOLORXX. Fill in what the app should look like.	|
-|	Auto Email / Text	|		|	An email or text message notifing the request's user of the updated status of the request shall be sent upon the driver updating the status throught the application. The initial message shall have text mobile number and email address of the driver. <br/>It would be nice to have two way communication so the user can communicate with the driver.	|
-|	Google Maps	|		|	A driver should be able to click on a request address and view a map of where the address is located. <br/>Would be nice to click on a directions link and have a map with directions from current location to pickup address then to dropoff address. 	|
+	Date Updated: 	3/21/19						
+|	Backlog Items	|	Completed	|	Description	|	Size	|
+|	---	|	:---:	|	---	|	:---:	|
+|	Policy Authorization	|	X	|	Users should be directed to login if trying to access application directly. If a user tries to access the driver functionality without appling for driver status they should be blocked for security reasons.	|	3	|
+|	Address Book	|	X	|	The user should be able to select from a list of previously used addresses to auto populate the fields of a new or existing request. This is to ease the users expierence in filling out the required forms.	|	2	|
+|	Policy Authorization Driver Redirect	|		|	Driver should be redirected to to user request page if logged in.	|	2	|
+|	Design	|		|	Ship It Logo on navigation bar will lead to Home<br/>Navigation bar should be Dark Gray. <br/>Navigation Bar will highlight active page with different color or shade<br/>Home Page will include a banner with info and picture about SHIP IT<br/>Home page will also highlight team members under banner<br/>Floating Labels will be included in all forms<br/>Sign in /Sign Up Form will be contained within a canvas<br/>Rounded Buttons<br/>Website colors will be Dark Gray Offwhite, Green, Red<br/>3 infographic pictures will be included	|	3	|
+|	Auto Email 	|		|	An email notifing the request's user of the updated status of the request shall be sent upon the driver updating the status throught the application. The initial message shall have text mobile number and email address of the driver. <br/>It would be nice to have two way communication so the user can communicate with the driver.	|	5	|
+|	Auto Text	|		|	An text message notifing the request's user of the updated status of the request shall be sent upon the driver updating the status throught the application. The initial message shall have text mobile number and email address of the driver. <br/>It would be nice to have two way communication so the user can communicate with the driver.	|	5	|
+|	Google Maps	|		|	A driver should be able to click on a request address and view a map of where the address is located. <br/>Would be nice to click on a directions link and have a map with directions from current location to pickup address then to dropoff address. 	|	3	|
+|	Deployment	|		|		|		|
