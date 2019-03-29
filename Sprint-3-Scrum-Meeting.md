@@ -17,5 +17,5 @@ Date: 		3/28/19
 |	Sean	|	Created Logo png file for icon	|	None	|	Home screen flow of traffic	|		
 |	Josh	|	Created interface for DBContext and wrote tests for controllers	|	I have a wedding this weekend so I will be unavailable. 	|	Update documentation for sprint: <br/> - Update wiki backlog with changed priorities and new stories <br/> - Update scrum meeting minutes <br/> - About page and testing	|		
 										
-	### Sidebars and Resolutions									
-	Josh:	I will communicate during the week. If assistance is needed I will ask prior to meeting Tuesday. I will also have required scrum documentation uploaded before the weekend.								
+### Sidebars and Resolutions									
+Josh:	I will communicate during the week. If assistance is needed I will ask prior to meeting Tuesday. I will also have required scrum documentation uploaded before the weekend.								
