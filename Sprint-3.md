@@ -14,3 +14,4 @@
 |	Remove Auto redirect	|	Zafer	|	Remove auto redirect from confirmation pages	|		|		|
 |	Remove Auto redirect	|	Gavin	|	Add buttons for update and continue 	|		|		|
 |	Remove Auto redirect	|	Gavin	|	Test button functionality.	|		|		|
+|	Fix Tests	|	Gavin	|	Write tests to test user claims	|		|		|
