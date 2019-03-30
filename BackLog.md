@@ -9,6 +9,7 @@
 |	About Page	|		|	As a user I want a about page link in th navigation bar that contains the information about each developer and the mission of the application. 	|	1	|
 |	Form Fields Formatting	|		|	As a user I want to see narrower form fields and better layout for a better user expierence.	|	2	|
 |	Remove Auto redirect	|		|	As a user I do not want to be automatically redirected from confirmation page but would like the option to update link form that page so I can correct potential errors.	|	1	|
+|	Fix Tests	|		|	As a system administrator I want tests that check a user claim and requests work together and perform with expected results so developers know what the requirements are when refactoring code.	|	1	|
 |	Deployment	|		|		|		|
 |	Auto Email 	|		|	As a user I want to receive an email notifying me of the updated status when the driver accepts the delivery. The initial message shall have text mobile number and email address of the driver. <br/>It would be nice to have two way communication so the user can communicate with the driver.	|	5	|
 |	Auto Text	|		|	As a user I want to receive a text message notifying me of the updated status when the driver accepts the delivery. The initial message shall have text mobile number and email address of the driver. <br/>It would be nice to have two way communication so the user can communicate with the driver.<br/>I would also like the option to opt out of text messages.	|	5	|
