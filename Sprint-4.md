@@ -16,3 +16,4 @@
 |	Update Driver Info	|	Gavin	|	Filter open requests by zip code.	|		|		|
 |	Update Driver Info	|	Zafer	|	Ensure proper testing of views	|		|		|
 |	Deployment	|	Zafer	|	Deploy app	|		|		|
+|	Deployment	|	Zafer	|	Test all deployed functions	|		|		|
