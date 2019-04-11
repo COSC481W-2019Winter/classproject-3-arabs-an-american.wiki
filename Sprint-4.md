@@ -15,5 +15,5 @@
 |	Update Driver Info	|	Gavin	|	A driver may only commit to one delivery at a time. 	|		|		|
 |	Update Driver Info	|	Gavin	|	Filter open requests by zip code.	|		|		|
 |	Update Driver Info	|	Zafer	|	Ensure proper testing of views	|		|		|
-|	Deployment	|	Zafer	|	Deploy app	|		|		|
-|	Deployment	|	Zafer	|	Test all deployed functions	|		|		|
+|	Deployment	|	Zafer	|	Deploy app	|		|	Done	|
+|	Deployment	|	Zafer	|	Test all deployed functions	|		|	Done	|
