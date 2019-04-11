@@ -1,4 +1,10 @@
-|	Auto Email 	|		|	As a user I want to receive an email notifying me of the updated status when the driver accepts the delivery. The initial message shall have text mobile number and email address of the driver. <br/>It would be nice to have two way communication so the user can communicate with the driver.<br/>Once driver selects a delivery a generated email shall be sent to the requester with driver information (name, car information). <br/>At completion of delivery a confirmation email will be sent to requesting user containing request number and date of completion. Design Specification	|	5	|
-|	State selection 	|		|	As a user I want to have a drop down selection of state codes as the input for all states inputs to standardize the input of state information.	|	2	|
-|	Password Hiding	|		|	Aa a user I want the characters of my password hidden with a selection for showing for security of personal information.	|	1	|
-|	Check Email format	|		|	As a user I want my input email address format validated before the submission of information to the database to reduce errors from improper user input. 	|	1	|
+	Date: 	4/11/19								
+|	Backlog Items	|	Assigned	|	Not started Tasks	|	Work In Progress	|	Completed Tasks	|
+|	---	|	---	|	---	|	---	|	---	|
+|	Auto Email 	|	Gavin 	|	Send email to user when request is accepted by driver	|		|		|
+|	Auto Email 	|	Anas	|	Send email to driver from user from requests screen 	|		|		|
+|	Auto Email 	|	Everyone	|	Set up environment for email services.	|		|		|
+|	State selection 	|	Josh	|	Create List of states	|		|		|
+|	State selection 	|	Zafer	|	Add selection box for states 	|		|		|
+|	Password Hiding	|	Sean	|	Ensure password characters are block kwhen typing password and signup	|		|		|
+|	Check Email format	|	Mohammed	|	Verify email follows formatting x*@x*.xxx	|		|		|
