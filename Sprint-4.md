@@ -11,7 +11,7 @@
 |	Update User Functions	|	Sean	|	Add delivery time.	|		|	Done	|
 |	Update User Functions	|	Josh / Sean	|	Test update account controller	|		|	Done	|
 |	Update Driver Info	|	Mohammad	|	Add drivers licence to driver 	|		|	Done	|
-|	Update Driver Info	|	Mohammad	|	Stop auto driver status	|		|		|
+|	Update Driver Info	|	Mohammad	|	Stop auto driver status	|		|	Done	|
 |	Update Driver Info	|	Gavin	|	A driver may only commit to one delivery at a time. 	|		|		|
 |	Update Driver Info	|	Gavin	|	Filter open requests by zip code.	|		|		|
 |	Update Driver Info	|	Zafer	|	Ensure proper testing of views	|		|		|
