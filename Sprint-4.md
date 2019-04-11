@@ -3,7 +3,7 @@
 |	---	|	---	|	---	|	---	|	---	|
 |	Design	|	Anas	|	Navigation bar active tab	|		|	Done	|
 |	Design	|	Anas	|	Test navigation active tab	|		|	Done	|
-|	Form Fields Formatting	|	Mohammad	|	Narrow Form Field	|		|		|
+|	Form Fields Formatting	|	Mohammad	|	Narrow Form Field	|		|	Done	|
 |	Form Fields Formatting	|	Mohammad	|	Test field for screns fit	|		|		|
 |	Update User Functions	|	Josh	|	Make User profile editable	|		|	Done	|
 |	Update User Functions	|	Josh	|	Add upload file to request creation	|		|	Done	|
